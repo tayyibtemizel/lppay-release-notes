@@ -1,6 +1,79 @@
 {
   "releases" : [
     {
+      "version" : "1.1.5",
+      "date" : "2026-12-15",
+      "items" : [
+        {
+          "type" : "feature",
+          "icon" : "doc.text.fill",
+          "iconColor" : "#5856D6",
+          "title" : "A4 invoices",
+          "description" : "Germany: turn any sale into an A4 invoice with the buyer's name, address and tax ID, then print it or share it as a PDF.",
+          "gifURL" : null,
+          "steps" : [
+            {
+              "title" : "Add the buyer",
+              "description" : "On the payment screen tap Invoice, fill in the buyer's details, tap Save and take the payment.",
+              "gifURL" : "https://raw.githubusercontent.com/tayyibtemizel/lppay-release-notes/refs/heads/main/images/invoice-buyer.gif"
+            },
+            {
+              "title" : "Print or share",
+              "description" : "Receipts → Detail → Invoice (A4). Check the preview, then print it or share the PDF.",
+              "gifURL" : "https://raw.githubusercontent.com/tayyibtemizel/lppay-release-notes/refs/heads/main/images/invoice-a4.gif"
+            }
+          ]
+        },
+        {
+          "type" : "feature",
+          "icon" : "percent",
+          "iconColor" : "#FF9F0A",
+          "title" : "VAT-exempt sales with SIGN IT",
+          "description" : "Italy: flat-rate (forfettario) and other VAT-exempt businesses can now sign their sales with SIGN IT. Give a 0 % tax group its VAT nature (N1–N6).",
+          "gifURL" : null,
+          "steps" : [
+            {
+              "title" : "Set the VAT nature",
+              "description" : "Menu → Product → % → Tax Groups. Name the group, choose the 0 % tax, pick the VAT nature and tap +. Then assign the group to your products.",
+              "gifURL" : "https://raw.githubusercontent.com/tayyibtemizel/lppay-release-notes/refs/heads/main/images/vat-nature.gif"
+            }
+          ]
+        },
+        {
+          "type" : "bugFix",
+          "icon" : "barcode.viewfinder",
+          "iconColor" : "#FF3B30",
+          "title" : "Weighed items by barcode",
+          "description" : "Scanning a barcode or typing a PLU for a weighed item now asks for the quantity.",
+          "gifURL" : null
+        },
+        {
+          "type" : "bugFix",
+          "icon" : "arrow.triangle.2.circlepath",
+          "iconColor" : "#FF3B30",
+          "title" : "LPBoss reports",
+          "description" : "Refunds now leave revenue in LPBoss and are booked on the tender they were paid back with. Amounts are rounded to two decimals.",
+          "gifURL" : null
+        },
+        {
+          "type" : "bugFix",
+          "icon" : "arrow.clockwise.circle.fill",
+          "iconColor" : "#FF3B30",
+          "title" : "Subscription retry",
+          "description" : "After a failed subscription attempt, Start can be tapped again and the error is shown only once.",
+          "gifURL" : null
+        },
+        {
+          "type" : "bugFix",
+          "icon" : "list.bullet.rectangle.fill",
+          "iconColor" : "#FF3B30",
+          "title" : "Tax settings",
+          "description" : "The last tax group is no longer hidden behind the buttons, menus list top to bottom and the form clears after adding.",
+          "gifURL" : null
+        }
+      ]
+    },
+    {
       "version" : "1.1.4",
       "date" : "2026-11-19",
       "items" : [
